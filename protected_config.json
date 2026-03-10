@@ -1,0 +1,19 @@
+{
+  "_WARNING": "\u26a0\ufe0f LIVE MODE \u2014 REAL MONEY. DO NOT CHANGE WITHOUT SANS APPROVAL.",
+  "_UPDATED": "2026-03-07 \u2014 tightened SL, raised floor, min_score=6",
+  "paper_mode": false,
+  "position_size_usd": 5,
+  "starting_balance": 1000.0,
+  "entry_price_min": 0.25,
+  "entry_price_max": 0.4,
+  "late_entry_price_max": 0.4,
+  "btc_tolerance": 0.15,
+  "indicator_trend_min": 1,
+  "speed_scalp_enabled": false,
+  "contrarian_enabled": false,
+  "anti_cascade_same_dir_block_s": 120,
+  "no_entry_last_seconds": 60,
+  "emergency_loss_streak": 3,
+  "hard_tp_pct": 0.4,
+  "hard_sl_pct": 0.2
+}

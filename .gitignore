@@ -1,0 +1,13 @@
+*.pyc
+__pycache__/
+.secrets/
+*.env
+*.log
+signal_log.jsonl
+window_outcomes.jsonl
+trade_archives/
+position_history.json
+adaptive_state.json
+tick_data/
+.agents/
+memory/
